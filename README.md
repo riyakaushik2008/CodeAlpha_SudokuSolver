@@ -1,18 +1,18 @@
-\# Sudoku Solver | CodeAlpha Internship
+﻿# Sudoku Solver | CodeAlpha Internship
 
 
 
-!\[Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
+![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
 
-!\[Algorithm](https://img.shields.io/badge/Algorithm-Backtracking-orange)
+![Algorithm](https://img.shields.io/badge/Algorithm-Backtracking-orange)
 
-!\[Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
 
-!\[Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -36,65 +36,65 @@ and automatic solution verification.
 
 
 
-\## Features
+## Features
 
 
 
-\- Interactive coloured console interface
+- Interactive coloured console interface
 
-\- Easy, Medium and Hard difficulty levels
+- Easy, Medium and Hard difficulty levels
 
-\- Custom Sudoku puzzle input
+- Custom Sudoku puzzle input
 
-\- Recursive backtracking algorithm
+- Recursive backtracking algorithm
 
-\- Row, column and 3x3 subgrid validation
+- Row, column and 3x3 subgrid validation
 
-\- Automatic solution verification
+- Automatic solution verification
 
-\- Invalid input handling
+- Invalid input handling
 
-\- Duplicate number detection
+- Duplicate number detection
 
-\- Unsolvable puzzle detection
+- Unsolvable puzzle detection
 
-\- Execution time measurement
+- Execution time measurement
 
-\- Recursive calls counter
+- Recursive calls counter
 
-\- Backtracking counter
+- Backtracking counter
 
-\- Custom input cancellation
+- Custom input cancellation
 
-\- Repeated puzzle solving
-
-
-
-\## Technologies Used
+- Repeated puzzle solving
 
 
 
-\- C++
-
-\- Object and function-based modular programming
-
-\- Recursion
-
-\- Backtracking
-
-\- Two-dimensional arrays
-
-\- C++ Chrono Library
-
-\- Windows Console API
-
-\- Visual Studio Code
-
-\- GCC Compiler
+## Technologies Used
 
 
 
-\## Algorithm
+- C++
+
+- Object and function-based modular programming
+
+- Recursion
+
+- Backtracking
+
+- Two-dimensional arrays
+
+- C++ Chrono Library
+
+- Windows Console API
+
+- Visual Studio Code
+
+- GCC Compiler
+
+
+
+## Algorithm
 
 
 
@@ -102,39 +102,39 @@ The Sudoku Solver uses the Backtracking algorithm.
 
 
 
-1\. Find an empty cell in the Sudoku board.
+1. Find an empty cell in the Sudoku board.
 
-2\. Try numbers from 1 to 9.
+2. Try numbers from 1 to 9.
 
-3\. Check whether the number satisfies Sudoku constraints.
+3. Check whether the number satisfies Sudoku constraints.
 
-4\. Place the number if it is valid.
+4. Place the number if it is valid.
 
-5\. Recursively solve the remaining empty cells.
+5. Recursively solve the remaining empty cells.
 
-6\. If no valid number exists, undo the previous placement.
+6. If no valid number exists, undo the previous placement.
 
-7\. Continue until the puzzle is solved or no solution exists.
+7. Continue until the puzzle is solved or no solution exists.
 
-8\. Verify the generated solution.
-
-
-
-\## Sudoku Rules
+8. Verify the generated solution.
 
 
 
-\- Each row must contain numbers from 1 to 9 without repetition.
-
-\- Each column must contain numbers from 1 to 9 without repetition.
-
-\- Each 3x3 subgrid must contain unique numbers.
-
-\- Original puzzle numbers must remain unchanged.
+## Sudoku Rules
 
 
 
-\## Performance Analysis
+- Each row must contain numbers from 1 to 9 without repetition.
+
+- Each column must contain numbers from 1 to 9 without repetition.
+
+- Each 3x3 subgrid must contain unique numbers.
+
+- Original puzzle numbers must remain unchanged.
+
+
+
+## Performance Analysis
 
 
 
@@ -160,13 +160,13 @@ compiler settings and system workload.
 
 
 
-\## Time and Space Complexity
+## Time and Space Complexity
 
 
 
-\- Worst-case time complexity: O(9^E)
+- Worst-case time complexity: O(9^E)
 
-\- Auxiliary space complexity: O(E)
+- Auxiliary space complexity: O(E)
 
 
 
@@ -176,13 +176,13 @@ These bounds treat the 9x9 board size as fixed.
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
 ```text
 
-CodeAlpha\\\_SudokuSolver/
+CodeAlpha\\_SudokuSolver/
 
 |
 
@@ -200,23 +200,23 @@ CodeAlpha\\\_SudokuSolver/
 
 
 
-\## Installation and Usage
+## Installation and Usage
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
-\- Windows operating system
+- Windows operating system
 
-\- GCC / MinGW C++ compiler
+- GCC / MinGW C++ compiler
 
-\- Visual Studio Code or another C++ editor
+- Visual Studio Code or another C++ editor
 
 
 
-\### Compile the Project
+### Compile the Project
 
 
 
@@ -228,7 +228,7 @@ g++ main.cpp sudoku.cpp -o sudoku.exe
 
 
 
-\### Run the Application
+### Run the Application
 
 
 
@@ -240,21 +240,21 @@ g++ main.cpp sudoku.cpp -o sudoku.exe
 
 
 
-\## Application Menu
+## Application Menu
 
 
 
 ```text
 
-1\\. Easy Sudoku
+1\. Easy Sudoku
 
-2\\. Medium Sudoku
+2\. Medium Sudoku
 
-3\\. Hard Sudoku
+3\. Hard Sudoku
 
-4\\. Enter Custom Sudoku
+4\. Enter Custom Sudoku
 
-5\\. Exit
+5\. Exit
 
 ```
 
@@ -266,7 +266,7 @@ Use 0 to represent an empty cell.
 
 
 
-\## Testing
+## Testing
 
 
 
@@ -274,95 +274,95 @@ The application has been tested for:
 
 
 
-\- Valid Sudoku puzzles
+- Valid Sudoku puzzles
 
-\- Multiple difficulty levels
+- Multiple difficulty levels
 
-\- Invalid menu choices
+- Invalid menu choices
 
-\- Alphabet input
+- Alphabet input
 
-\- Duplicate numbers
+- Duplicate numbers
 
-\- Incomplete row input
+- Incomplete row input
 
-\- Out-of-range values
+- Out-of-range values
 
-\- Unsolvable puzzles
+- Unsolvable puzzles
 
-\- Solution verification
+- Solution verification
 
-\- Repeated execution
+- Repeated execution
 
-\- Custom input cancellation
-
-
-
-\## Limitations
+- Custom input cancellation
 
 
 
-\- The coloured console interface uses the Windows Console API.
-
-\- The solver returns the first valid solution.
-
-\- Multiple-solution uniqueness checking is not implemented.
-
-\- Difficulty labels represent predefined example puzzles.
+## Limitations
 
 
 
-\## Future Enhancements
+- The coloured console interface uses the Windows Console API.
+
+- The solver returns the first valid solution.
+
+- Multiple-solution uniqueness checking is not implemented.
+
+- Difficulty labels represent predefined example puzzles.
 
 
 
-\- Graphical User Interface
-
-\- Sudoku puzzle generator
-
-\- Multiple solution detection
-
-\- Minimum Remaining Values optimization
-
-\- Cross-platform console support
-
-\- Sudoku hints and step-by-step visualization
+## Future Enhancements
 
 
 
-\## Learning Outcomes
+- Graphical User Interface
+
+- Sudoku puzzle generator
+
+- Multiple solution detection
+
+- Minimum Remaining Values optimization
+
+- Cross-platform console support
+
+- Sudoku hints and step-by-step visualization
 
 
 
-\- Understanding recursion and backtracking
-
-\- Working with two-dimensional arrays
-
-\- Modular C++ programming
-
-\- Input validation and error handling
-
-\- Algorithm performance analysis
-
-\- Software testing and debugging
+## Learning Outcomes
 
 
 
-\## Internship Details
+- Understanding recursion and backtracking
+
+- Working with two-dimensional arrays
+
+- Modular C++ programming
+
+- Input validation and error handling
+
+- Algorithm performance analysis
+
+- Software testing and debugging
 
 
 
-\- Organization: CodeAlpha
-
-\- Domain: C++ Programming
-
-\- Project: Sudoku Solver
-
-\- Task: 3
+## Internship Details
 
 
 
-\## Acknowledgement
+- Organization: CodeAlpha
+
+- Domain: C++ Programming
+
+- Project: Sudoku Solver
+
+- Task: 3
+
+
+
+## Acknowledgement
 
 s
 
@@ -372,29 +372,30 @@ C++ Programming Internship to strengthen practical
 
 programming and problem-solving skills.
 
-\## Application Screenshots
+## Application Screenshots
 
 
 
-\### Main Menu
+### Main Menu
 
 
 
-!\[Main Menu](screenshots/01-main-menu.png)
+![Main Menu](screenshots/01-main-menu.png)
 
 
 
-\### Original Sudoku Puzzle
+### Original Sudoku Puzzle
 
 
 
-!\[Original Puzzle](screenshots/02-original-puzzle.png)
+![Original Puzzle](screenshots/02-original-puzzle.png)
 
 
 
-\### Solved Sudoku Puzzle
+### Solved Sudoku Puzzle
 
 
 
-!\[Solved Puzzle](screenshots/03-solved-puzzle.png)
+![Solved Puzzle](screenshots/03-solved-puzzle.png)
+
 

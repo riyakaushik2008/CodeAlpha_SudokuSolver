@@ -1,0 +1,25 @@
+# Executable files
+*.exe
+*.out
+
+# Compiled files
+*.o
+*.obj
+*.dll
+
+# Build directories
+build/
+bin/
+dist/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Windows system files
+Thumbs.db
+Desktop.ini
